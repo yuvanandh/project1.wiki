@@ -1,5 +1,5 @@
 # steps to install and using Github
-1.Download GIT
+1. Download GIT 
 2.Install GIT
 3.Dowload Github
 4.Login to your Github or create your account
